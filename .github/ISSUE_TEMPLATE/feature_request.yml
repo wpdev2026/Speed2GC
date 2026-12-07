@@ -1,0 +1,43 @@
+name: Feature request
+description: Suggest an improvement for Speed2GC.
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please describe your suggestion in English.
+        Text reports only: do not upload files, screenshots,
+        diagnostic packages, or workout data.
+        Never include passwords, session tokens, or account details.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or need
+      description: What would you like to achieve, and what is missing?
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested improvement
+      description: Describe how the feature should work.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Optional. Describe any alternatives or workarounds.
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I checked existing issues for similar suggestions.
+          required: true
+        - label: My suggestion contains no attachments or sensitive information.
+          required: true
