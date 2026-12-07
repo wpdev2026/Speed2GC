@@ -9,44 +9,23 @@ to Garmin Connect.
 
 ## Features
 
-### Sync workouts to Garmin Connect
+## Features
 
-Retrieve your Speediance workout history and transfer workouts
-to Garmin Connect directly from the app.
-
-### Export FIT files
-
-Export workouts as FIT files for manual import into Garmin Connect
-or to keep a local copy of your training data.
-
-### Merge workout entries
-
-Combine related Speediance workout entries into a single activity.
-You can adjust this option in the settings.
-
-### View workout details
-
-Review workout information such as duration, calories, exercises,
-sets, and repetitions, depending on the data provided by Speediance.
-
-### Track synchronization results
-
-See which workouts have been synced and which uploads have failed.
-Open an entry to review its details and available error information.
-
-### Retry failed uploads
-
-Mark failed entries for another sync attempt. When necessary,
-regenerate the local FIT file before trying again.
-
-### Check provider connections
-
-Check your Speediance and Garmin Connect connections within the app.
-Connection indicators show the result for each provider.
-
-### Light and dark appearance
-
-Use the app with a light or dark appearance to suit your preferences.
+- **Garmin Connect sync:** Retrieve your Speediance workout history
+  and transfer workouts directly to Garmin Connect.
+- **FIT export:** Export workouts for manual import into Garmin Connect
+  or to keep local copies of your training data.
+- **Merge entries:** Combine related Speediance workout entries into
+  a single activity. This option is adjustable in the settings.
+- **Workout details:** Review duration, calories, exercises, sets,
+  and repetitions, depending on the data provided by Speediance.
+- **Sync results:** Track successful and failed uploads, view entry
+  details, and review available error information.
+- **Retry uploads:** Mark failed entries for another sync attempt
+  and regenerate local FIT files when necessary.
+- **Connection checks:** Check Speediance and Garmin Connect
+  connections and see each provider’s status.
+- **Appearance:** Choose a light or dark appearance.
 
 ## Screenshots
 
