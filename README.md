@@ -15,9 +15,14 @@ to Garmin Connect.
 
 ## Screenshots
 
-| Home | Settings |
-| --- | --- |
-| ![Speed2GC home screen](screenshot_home.png) | ![Speed2GC settings screen](screenshot_settings.png) |
+Click a thumbnail to view the full-size screenshot.
+
+<a href="https://raw.githubusercontent.com/wpdev2026/Speed2GC/main/screenshot_home.png">
+  <img src="screenshot_home.png" alt="Speed2GC home screen" width="220">
+</a>
+<a href="https://raw.githubusercontent.com/wpdev2026/Speed2GC/main/screenshot_settings.png">
+  <img src="screenshot_settings.png" alt="Speed2GC settings screen" width="220">
+</a>
 
 ## Download and installation
 
