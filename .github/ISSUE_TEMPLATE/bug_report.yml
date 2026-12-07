@@ -1,0 +1,59 @@
+name: Bug report
+description: Report a problem with Speed2GC.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please describe the problem in English.
+        Text reports only: do not upload files, screenshots,
+        diagnostic packages, or workout data.
+        Never include passwords, session tokens, or account details.
+
+  - type: input
+    id: app_version
+    attributes:
+      label: Speed2GC version
+      placeholder: "e.g. 0.1.65-beta"
+    validations:
+      required: true
+
+  - type: input
+    id: android_version
+    attributes:
+      label: Android version
+      placeholder: "e.g. Android 15"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Problem description
+      description: What happened, and what did you expect?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Describe the steps needed to reproduce the problem.
+    validations:
+      required: true
+
+  - type: input
+    id: error
+    attributes:
+      label: Error message or code
+      description: Optional. Remove personal information before pasting.
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I checked existing issues for the same problem.
+          required: true
+        - label: My report contains no attachments or sensitive information.
+          required: true
