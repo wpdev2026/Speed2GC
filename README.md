@@ -9,8 +9,6 @@ to Garmin Connect.
 
 ## Features
 
-## Features
-
 - **Garmin Connect sync:** Retrieve your Speediance workout history
   and transfer workouts directly to Garmin Connect.
 - **FIT export:** Export workouts for manual import into Garmin Connect
@@ -75,12 +73,19 @@ manually through the Garmin Connect website.
 Speed2GC is provided free of charge. The app’s source code is
 not published. This is not an open-source release.
 
-Separate terms of use will be provided in this repository.
+You may use Speed2GC free of charge, without a time limit, including for
+professional and commercial purposes. You may redistribute the unmodified
+APK free of charge with its notices intact.
+
+See the [Terms of Use](TERMS.md) for the full usage and redistribution
+conditions, modification restrictions, third-party license provisions,
+and beta and support information. Mandatory statutory rights remain unaffected.
 
 ## Feedback
 
-Bug reports and suggestions are welcome through
+Bug reports and feature suggestions are welcome through
 [GitHub Issues](https://github.com/wpdev2026/Speed2GC/issues).
+Use the **Bug report** or **Feature request** form and write in English.
 
 When reporting a problem, please include:
 
@@ -89,9 +94,14 @@ When reporting a problem, please include:
 - Steps to reproduce the problem
 - The error message, if available
 
-Do not publish passwords, login credentials, session tokens,
-or personal workout data. Remove sensitive information from
-screenshots and diagnostic logs before sharing them.
+Text reports only. Do not upload attachments, screenshots, personal
+diagnostic packages, raw provider responses, or workout/FIT files.
+Never publish passwords, login credentials, session tokens, account details,
+or personal workout data. Review error text before posting. Issues are public.
+
+No response time, fix, or implementation of a suggestion is guaranteed.
+Privacy information is available in the app under
+**Settings → About → Privacy**.
 
 ## Disclaimer
 
